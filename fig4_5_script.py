@@ -1,7 +1,5 @@
 """
-Figures 4-5: RMSE change from adding process mining features, with Bonferroni-adjusted
-99.75% two-way cluster bootstrap intervals.
-
+Figures 4, 5
 Input  : bootstrap_ci_{YEAR}.csv  (written by the experiment notebook of each year;
          columns Model, Delta_pct, CIadj_lo, CIadj_hi)
 Output : ci_{YEAR}.png
