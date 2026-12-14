@@ -1,5 +1,5 @@
 """
-Figures 6-7
+Figures 6, 7
 Input  : category_cv_rmse_median_{YEAR}.csv  (median CV(RMSE) per building type and model)
          category_sample_sizes_{YEAR}.csv    (number of buildings per building type)
          both written by the experiment notebook of each year
