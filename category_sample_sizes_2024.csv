@@ -1,0 +1,11 @@
+Group,n_buildings,n_cases
+Apartment,9,153
+Commercial,10,170
+Department Store,16,272
+Hospital,9,153
+Hotel,10,170
+IDC(Telecommunications Exchange),9,153
+Others,10,170
+Public,8,136
+Research Institute,9,153
+School,10,170

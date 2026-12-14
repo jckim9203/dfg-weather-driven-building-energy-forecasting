@@ -1,0 +1,13 @@
+Group,n_buildings,n_cases
+Apartment,8,136
+Commercial,8,136
+Data Center,5,85
+Department Store,8,136
+Hospital,8,136
+Hotel & Resort,8,136
+Mart,8,136
+Office,8,136
+Others,15,255
+Public,8,136
+Research Institute,8,136
+University,8,136
