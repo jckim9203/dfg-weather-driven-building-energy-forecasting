@@ -1,5 +1,5 @@
 """
-Figures 2, 3: overall RMSE of the base and process mining (+PM) version of each model.
+Figures 2, 3
 Input  : results_all_models_{YEAR}.csv  (written by the experiment notebook of each year)
 Output : dot_{YEAR}.png
 Usage  : python fig2_3_dotplot.py   (run in the folder that contains the CSV files)
