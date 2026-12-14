@@ -1,7 +1,5 @@
 """
-Figures 6-7: median building-level CV(RMSE) by building type and model configuration.
-CV(RMSE) of a building = RMSE of the building / its mean consumption in the test period x 100.
-
+Figures 6-7
 Input  : category_cv_rmse_median_{YEAR}.csv  (median CV(RMSE) per building type and model)
          category_sample_sizes_{YEAR}.csv    (number of buildings per building type)
          both written by the experiment notebook of each year
